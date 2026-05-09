@@ -10,13 +10,13 @@ sudo apt install nodejs
 sudo apt install npm
 
 # Clone the repository
-git clone https://github.com/cSahu14/aws-demo-project.git
+git clone https://github.com/cSahu14/aws-demo-project.git /home/ubuntu/project
 
 # CD in the folder
-cd aws-demo-project
+cd home/ubuntu/project
 
 # install packages
-npm install
+sudo npm install
 
 # Turn-up the servers
-npx pm2 start index.js
+sudo npx pm2 start index.js
